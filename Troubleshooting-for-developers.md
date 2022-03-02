@@ -6,7 +6,7 @@ _NOTE: These instructions are applicable to Windows Mixed Reality immersive head
 
 Before starting, please close any OpenXR application, and close the Mixed Reality Portal. This is to ensure that the trace to capture will start from a fresh state.
 
-1. Download the [tracing profile](https://github.com/microsoft/OpenXR-MixedReality/WinXR.wprp) (`WinXR.wprp`)
+1. Download the [tracing profile](https://github.com/microsoft/OpenXR-MixedReality/raw/main/WinXR.wprp) (`WinXR.wprp`)
 1. Open an **elevated** command line prompt or PowerShell prompt
 1. Use the following command: `wpr -start path\to\WinXR.wprp -filemode`
 1. Open your OpenXR application and reproduce the issue
@@ -22,7 +22,7 @@ _NOTE: These instructions are applicable to HoloLens 2 and Windows Mixed Reality
 Before starting, please close any OpenXR application, and close the Mixed Reality Portal. This is to ensure that the trace to capture will start from a fresh state.
 
 1. [Enable the Device Portal](https://docs.microsoft.com/en-us/windows/uwp/debug-test-perf/device-portal-desktop#set-up-windows-device-portal-on-a-desktop-device)
-1. Download the [tracing profile](https://github.com/microsoft/OpenXR-MixedReality/WinXR.wprp) (`WinXR.wprp`)
+1. Download the [tracing profile](https://github.com/microsoft/OpenXR-MixedReality/raw/main/WinXR.wprp) (`WinXR.wprp`)
 1. Open the Device Portal
 1. From the menu on the left, navigate to _Performance tracing_ (on HoloLens 2, this might be under a _Performance_ submenu)
 1. Under _Select a profile_, choose _Custom profiles_, then _Choose File_
