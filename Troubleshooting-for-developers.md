@@ -1,5 +1,7 @@
 When communicating with the Windows Mixed Reality team to troubleshoot issues with OpenXR, the following tips are handy!
 
+**PRIVACY NOTICE: THE TRACE FILES CREATED THROUGH THE STEPS BELOW MAY COLLECT PERSONAL INFORMATION (SUCH AS WINDOWS USER NAME). DO NOT EVER UPLOAD THE TRACE FILE PUBLICLY ONLINE. ONLY SEND THE TRACE FILE PRIVATELY TO YOUR CONTACT AT MICROSOFT. YOUR DATA WILL NOT BE USED FOR ANY PURPOSE OTHER THAN PROVIDING SUPPORT. YOUR DATA WILL NOT BE SHARED OUTSIDE MICROSOFT.**
+
 # Capture a diagnostics trace from the command line
 
 _NOTE: These instructions are applicable to Windows Mixed Reality immersive headsets only._
